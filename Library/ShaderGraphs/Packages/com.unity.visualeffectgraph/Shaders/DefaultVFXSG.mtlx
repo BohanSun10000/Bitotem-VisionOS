@@ -1,0 +1,108 @@
+<?xml version ="1.0"?>
+<materialx version = "1.38" colorspace = "lin_rec709">
+    <dot name = "SampleTexture2D_RGBANode_f996d0c3e5784dd3a90980632349aaec" type = "vector4">
+        <input name = "in" type = "vector4" nodename = "SampleTexture2D_0_RGBANode_f996d0c3e5784dd3a90980632349aaec" />
+    </dot>
+    <RealityKitTexture2D name = "SampleTexture2D_0_RGBANode_f996d0c3e5784dd3a90980632349aaec" type = "vector4">
+        <input name = "file" type = "filename" nodename = "SampleTexture2D_TextureNode_f996d0c3e5784dd3a90980632349aaec" />
+        <input name = "texcoord" type = "vector2" nodename = "SampleTexture2D_0_RGBA_texcoordNode_f996d0c3e5784dd3a90980632349aaec" />
+        <input name = "min_filter" type = "string" value = "linear" />
+        <input name = "mag_filter" type = "string" value = "linear" />
+        <input name = "mip_filter" type = "string" value = "nearest" />
+        <input name = "u_wrap_mode" type = "string" value = "repeat" />
+        <input name = "v_wrap_mode" type = "string" value = "repeat" />
+        <input name = "max_anisotropy" type = "integer" value = "1" />
+    </RealityKitTexture2D>
+    <dot name = "SampleTexture2D_TextureNode_f996d0c3e5784dd3a90980632349aaec" type = "filename">
+        <input name = "in" type = "filename" nodename = "_MainTex" />
+    </dot>
+    <add name = "SampleTexture2D_0_RGBA_texcoordNode_f996d0c3e5784dd3a90980632349aaec" type = "vector2">
+        <input name = "in1" type = "vector2" nodename = "SampleTexture2D_0_RGBA_texcoord_in1Node_f996d0c3e5784dd3a90980632349aaec" />
+        <input name = "in2" type = "vector2" nodename = "SampleTexture2D_0_RGBA_texcoord_in2Node_f996d0c3e5784dd3a90980632349aaec" />
+    </add>
+    <multiply name = "SampleTexture2D_0_RGBA_texcoord_in1Node_f996d0c3e5784dd3a90980632349aaec" type = "vector2">
+        <input name = "in1" type = "vector2" nodename = "SampleTexture2D_UVNode_f996d0c3e5784dd3a90980632349aaec" />
+        <input name = "in2" type = "vector2" nodename = "SampleTexture2D_0_RGBA_texcoord_in1_in2Node_f996d0c3e5784dd3a90980632349aaec" />
+    </multiply>
+    <dot name = "SampleTexture2D_UVNode_f996d0c3e5784dd3a90980632349aaec" type = "vector2">
+        <input name = "in" type = "vector2" nodename = "SampleTexture2D_UVNode_f996d0c3e5784dd3a90980632349aaecAdd" />
+    </dot>
+    <texcoord name = "SampleTexture2D_UVNode_f996d0c3e5784dd3a90980632349aaecUV" type = "vector2">
+        <input name = "index" type = "integer" value = "0" />
+    </texcoord>
+    <multiply name = "SampleTexture2D_UVNode_f996d0c3e5784dd3a90980632349aaecMultiply" type = "vector2">
+        <input name = "in1" type = "vector2" nodename = "SampleTexture2D_UVNode_f996d0c3e5784dd3a90980632349aaecUV" />
+        <input name = "in2" type = "vector2" value = "1,-1" />
+    </multiply>
+    <add name = "SampleTexture2D_UVNode_f996d0c3e5784dd3a90980632349aaecAdd" type = "vector2">
+        <input name = "in1" type = "vector2" nodename = "SampleTexture2D_UVNode_f996d0c3e5784dd3a90980632349aaecMultiply" />
+        <input name = "in2" type = "vector2" value = "0,1" />
+    </add>
+    <swizzle name = "SampleTexture2D_0_RGBA_texcoord_in1_in2Node_f996d0c3e5784dd3a90980632349aaec" type = "vector2">
+        <input name = "in" type = "vector4" nodename = "TextureTransform_MainTex" />
+        <input name = "channels" type = "string" value = "xy" />
+    </swizzle>
+    <constant name = "TextureTransform_MainTex" type = "vector4">
+        <input name = "value" type = "vector4" value = "1,1,0,0" />
+    </constant>
+    <swizzle name = "SampleTexture2D_0_RGBA_texcoord_in2Node_f996d0c3e5784dd3a90980632349aaec" type = "vector2">
+        <input name = "in" type = "vector4" nodename = "TextureTransform_MainTex" />
+        <input name = "channels" type = "string" value = "zw" />
+    </swizzle>
+    <dot name = "SampleTexture2D_RNode_f996d0c3e5784dd3a90980632349aaec" type = "float">
+        <input name = "in" type = "float" nodename = "SampleTexture2D_0_RNode_f996d0c3e5784dd3a90980632349aaec" />
+    </dot>
+    <swizzle name = "SampleTexture2D_0_RNode_f996d0c3e5784dd3a90980632349aaec" type = "float">
+        <input name = "in" type = "vector4" nodename = "SampleTexture2D_0_RGBANode_f996d0c3e5784dd3a90980632349aaec" />
+        <input name = "channels" type = "string" value = "x" />
+    </swizzle>
+    <dot name = "SampleTexture2D_GNode_f996d0c3e5784dd3a90980632349aaec" type = "float">
+        <input name = "in" type = "float" nodename = "SampleTexture2D_0_GNode_f996d0c3e5784dd3a90980632349aaec" />
+    </dot>
+    <swizzle name = "SampleTexture2D_0_GNode_f996d0c3e5784dd3a90980632349aaec" type = "float">
+        <input name = "in" type = "vector4" nodename = "SampleTexture2D_0_RGBANode_f996d0c3e5784dd3a90980632349aaec" />
+        <input name = "channels" type = "string" value = "y" />
+    </swizzle>
+    <dot name = "SampleTexture2D_BNode_f996d0c3e5784dd3a90980632349aaec" type = "float">
+        <input name = "in" type = "float" nodename = "SampleTexture2D_0_BNode_f996d0c3e5784dd3a90980632349aaec" />
+    </dot>
+    <swizzle name = "SampleTexture2D_0_BNode_f996d0c3e5784dd3a90980632349aaec" type = "float">
+        <input name = "in" type = "vector4" nodename = "SampleTexture2D_0_RGBANode_f996d0c3e5784dd3a90980632349aaec" />
+        <input name = "channels" type = "string" value = "z" />
+    </swizzle>
+    <dot name = "SampleTexture2D_ANode_f996d0c3e5784dd3a90980632349aaec" type = "float">
+        <input name = "in" type = "float" nodename = "SampleTexture2D_0_ANode_f996d0c3e5784dd3a90980632349aaec" />
+    </dot>
+    <swizzle name = "SampleTexture2D_0_ANode_f996d0c3e5784dd3a90980632349aaec" type = "float">
+        <input name = "in" type = "vector4" nodename = "SampleTexture2D_0_RGBANode_f996d0c3e5784dd3a90980632349aaec" />
+        <input name = "channels" type = "string" value = "w" />
+    </swizzle>
+    <constant name = "_MainTex" type = "filename">
+        <input name = "value" type = "filename" value = "placeholder.png" />
+    </constant>
+    <multiply name = "MultiplyNode_32d51bd7aa6e4945a237caf032367a20" type = "vector4">
+        <input name = "in1" type = "vector4" nodename = "SampleTexture2D_RGBANode_f996d0c3e5784dd3a90980632349aaec" />
+        <input name = "in2" type = "vector4" nodename = "CastSwizzleFrom_BaseColorToMultiplyNode_32d51bd7aa6e4945a237caf032367a20in2" />
+    </multiply>
+    <constant name = "_BaseColor" type = "color4">
+        <input name = "value" type = "color4" value = "1,1,1,0" />
+    </constant>
+    <GeometryModification name = "SR_DefaultVFXSGVertex" type = "vertexshader">
+    </GeometryModification>
+    <realitykit_unlit name = "SR_DefaultVFXSG" type = "surfaceshader">
+        <input name = "applyPostProcessToneMap" type = "boolean" value = "false" />
+        <input name = "color" type = "color3" nodename = "CastSwizzleFromMultiplyNode_32d51bd7aa6e4945a237caf032367a20ToSR_DefaultVFXSGcolor" />
+    </realitykit_unlit>
+    <surfacematerial name = "USD_DefaultVFXSG" type = "material">
+        <input name = "vertexshader" type = "vertexshader" nodename = "SR_DefaultVFXSGVertex" />
+        <input name = "surfaceshader" type = "surfaceshader" nodename = "SR_DefaultVFXSG" />
+    </surfacematerial>
+    <swizzle name = "CastSwizzleFrom_BaseColorToMultiplyNode_32d51bd7aa6e4945a237caf032367a20in2" type = "vector4">
+        <input name = "in" type = "color4" nodename = "_BaseColor" />
+        <input name = "channels" type = "string" value = "rgba" />
+    </swizzle>
+    <swizzle name = "CastSwizzleFromMultiplyNode_32d51bd7aa6e4945a237caf032367a20ToSR_DefaultVFXSGcolor" type = "color3">
+        <input name = "in" type = "vector4" nodename = "MultiplyNode_32d51bd7aa6e4945a237caf032367a20" />
+        <input name = "channels" type = "string" value = "xyz" />
+    </swizzle>
+</materialx>
