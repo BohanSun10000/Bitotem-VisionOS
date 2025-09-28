@@ -1,1 +1,0 @@
-https://github.com/Unity-Technologies/FlatSharp/commit/8eb62e8f4c5c76b1a404bed1e1775bd720dc77f7
